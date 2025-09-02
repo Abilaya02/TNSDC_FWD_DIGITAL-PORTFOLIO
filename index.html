@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abilaya M - Data Science Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="https://via.placeholder.com/150" alt="Profile Picture" class="profile-pic">
+            <h1>Abilaya M</h1>
+            <p>Data Science Student | Machine Learning Enthusiast</p>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I’m Abilaya ,a Data Science student at Bharathiar University, passionate about leveraging data to solve real-world problems. My expertise lies in machine learning, data visualization, and statistical analysis. I’m proficient in Python, R, and SQL, and I enjoy building models that uncover actionable insights. Currently, I’m exploring deep learning and big data technologies to enhance my skill set.</p>
+        <p><strong>Education:</strong> B.Sc. in Data Science, Bharathiar University (2024–2027)</p>
+        <p><strong>Interests:</strong> Predictive modeling, data storytelling, and open-source contributions.</p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3>Programming</h3>
+                <ul>
+                    <li>Python (Pandas, NumPy, Scikit-learn)</li>
+                    <li>R Programming</li>
+                    <li>SQL</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Tools & Frameworks</h3>
+                <ul>
+                    <li>Data Visualization (Matplotlib, Seaborn, Tableau)</li>
+                    <li>Big Data (Hadoop, Spark)</li>
+                    <li>Jupyter Notebook</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Soft Skills</h3>
+                <ul>
+                    <li>Data Storytelling</li>
+                    <li>Problem-Solving</li>
+                    <li>Team Collaboration</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="ml">Machine Learning</button>
+            <button class="filter-btn" data-filter="viz">Visualization</button>
+        </div>
+        <div class="projects-grid">
+            <div class="project" data-category="ml">
+                <h3>Customer Churn Prediction</h3>
+                <p>Built a logistic regression model to predict customer churn for a telecom company using Python and Scikit-learn. Preprocessed data, performed feature engineering, and achieved 85% accuracy.</p>
+                <p><strong>Technologies:</strong> Python, Scikit-learn, Pandas</p>
+                <a href="#" class="project-link">View on GitHub</a>
+            </div>
+            <div class="project" data-category="viz">
+                <h3>Sales Dashboard in Tableau</h3>
+                <p>Developed an interactive dashboard to visualize sales trends and KPIs for a retail dataset. Included filters for region and product category.</p>
+                <p><strong>Technologies:</strong> Tableau, Excel</p>
+                <a href="#" class="project-link">View Dashboard</a>
+            </div>
+            <div class="project" data-category="ml">
+                <h3>Sentiment Analysis on Social Media</h3>
+                <p>Implemented a sentiment analysis model using NLP techniques and Python’s NLTK library to classify social media posts as positive, negative, or neutral.</p>
+                <p><strong>Technologies:</strong> Python, NLTK, Pandas</p>
+                <a href="#" class="project-link">View on GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>Experience</h2>
+        <div class="experience-item">
+            <h3>Data Science Intern, ABC Analytics (Summer 2024)</h3>
+            <p>Assisted in developing predictive models for customer behavior analysis. Cleaned and analyzed large datasets using Python and SQL.</p>
+        </div>
+        <div class="experience-item">
+            <h3>Research Assistant, Bharathiar University (2025–2027)</h3>
+            <p>Conducted statistical analysis for a research project on healthcare data, using R and Tableau for visualization.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <div class="social-links">
+            <a href="#" class="social-link">LinkedIn</a>
+            <a href="#" class="social-link">GitHub</a>
+            <a href="#" class="social-link">Twitter</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Abilaya M. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#" class="social-link">LinkedIn</a>
+            <a href="#" class="social-link">GitHub</a>
+            <a href="#" class="social-link">Twitter</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
